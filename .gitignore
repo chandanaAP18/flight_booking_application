@@ -1,0 +1,8 @@
+@"
+.env
+.venv/
+__pycache__/
+*.pyc
+bookings.json
+users.json
+"@ | Out-File -Encoding utf8 .gitignore
